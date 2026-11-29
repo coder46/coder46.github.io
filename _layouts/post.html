@@ -1,0 +1,22 @@
+---
+layout: default
+---
+<article class="post">
+  <header class="post__header">
+    <p class="eyebrow">FIELD NOTE</p>
+    <h1 class="post__title">{{ page.title | escape }}</h1>
+    <div class="post__meta">
+      <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time>
+      {% if page.tags.size > 0 %}
+        <span aria-hidden="true">·</span>
+        <span>{{ page.tags | join: " / " | upcase }}</span>
+      {% endif %}
+    </div>
+  </header>
+  <div class="post__content">
+    {{ content }}
+  </div>
+  <a class="text-link post__back" href="{{ '/' | relative_url }}#notes">
+    <span aria-hidden="true">←</span> Back to all notes
+  </a>
+</article>

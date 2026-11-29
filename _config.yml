@@ -1,0 +1,13 @@
+title: AI Engineering Notes
+description: "Notes from building intelligent systems: tools, trade-offs, and putting AI into production."
+url: https://coder46.github.io
+baseurl: ""
+timezone: America/Toronto
+markdown: kramdown
+permalink: /:year/:month/:day/:title/
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
