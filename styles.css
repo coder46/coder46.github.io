@@ -332,24 +332,6 @@ h1 {
   margin-bottom: 90px;
 }
 
-.about {
-  max-width: 560px;
-  padding: 0 0 100px;
-}
-
-.about h2 {
-  margin-bottom: 18px;
-  font-size: clamp(28px, 5vw, 38px);
-  font-weight: 400;
-  letter-spacing: 0;
-  line-height: 1.2;
-}
-
-.about > p:last-child {
-  margin-bottom: 0;
-  color: var(--text-secondary);
-}
-
 .footer {
   display: flex;
   min-height: 64px;
