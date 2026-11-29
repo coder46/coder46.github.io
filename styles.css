@@ -101,21 +101,21 @@ button:focus-visible {
 }
 
 .theme-toggle {
-  display: grid;
-  width: 30px;
-  height: 30px;
-  place-items: center;
-  border: 1px solid var(--rule);
+  display: inline-flex;
+  width: 32px;
+  height: 32px;
+  flex: 0 0 32px;
+  align-items: center;
+  justify-content: center;
+  border: 0;
   border-radius: 50%;
   padding: 0;
   background: transparent;
   color: inherit;
   cursor: pointer;
   font: inherit;
-}
-
-.theme-toggle:hover {
-  border-color: var(--muted);
+  line-height: 1;
+  vertical-align: middle;
 }
 
 .theme-toggle__icon {
