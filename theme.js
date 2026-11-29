@@ -5,7 +5,6 @@ function setTheme(theme) {
   const isLight = theme === "light";
 
   document.documentElement.dataset.theme = theme;
-  themeToggle.textContent = isLight ? "DARK" : "LIGHT";
   themeToggle.setAttribute("aria-label", `Switch to ${isLight ? "dark" : "light"} mode`);
   themeToggle.setAttribute("aria-pressed", String(isLight));
   themeColor.setAttribute("content", isLight ? "#f5f3ed" : "#000000");

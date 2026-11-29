@@ -101,12 +101,32 @@ button:focus-visible {
 }
 
 .theme-toggle {
-  border: 0;
+  display: grid;
+  width: 30px;
+  height: 30px;
+  place-items: center;
+  border: 1px solid var(--rule);
+  border-radius: 50%;
   padding: 0;
   background: transparent;
   color: inherit;
   cursor: pointer;
   font: inherit;
+}
+
+.theme-toggle:hover {
+  border-color: var(--muted);
+}
+
+.theme-toggle__icon {
+  display: none;
+  width: 17px;
+  height: 17px;
+}
+
+:root:not([data-theme="light"]) .theme-toggle__icon--sun,
+:root[data-theme="light"] .theme-toggle__icon--moon {
+  display: block;
 }
 
 .intro {
