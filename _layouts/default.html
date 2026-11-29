@@ -5,8 +5,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#000000">
     <script>
+      const savedTheme = localStorage.getItem("site-theme");
+      const prefersLight = window.matchMedia("(prefers-color-scheme: light)").matches;
       document.documentElement.dataset.theme =
-        localStorage.getItem("site-theme") === "light" ? "light" : "dark";
+        savedTheme === "light" || savedTheme === "dark"
+          ? savedTheme
+          : prefersLight ? "light" : "dark";
     </script>
     {% assign page_title = page.title | default: site.title %}
     {% assign page_description = page.description | default: site.description %}
