@@ -9,7 +9,7 @@ tags:
 
 As a Tech Lead, probably one of the easier parts of the job is "coding out" your plan. Years of executing well are what got you the Tech Lead job in the first place. Once you start leading your project, the things that your stakeholders care the most about are: Do you have a plan, and are you in control of the direction? A consistent plan with "managed" surprises is what you need.
 
-Huge shoutout to Noel D'Souza for introducing me to this framework. Here's the algorithm ;)
+Huge shoutout to [Noel](https://www.linkedin.com/in/noel-ds/) for introducing me to this framework. Here's the algorithm ;)
 
 -------
 
