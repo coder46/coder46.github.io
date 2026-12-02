@@ -33,7 +33,40 @@ The milestone ideology makes even more sense when you go back and read your plan
 
 ### 2. Update your milestones weekly
 
-Towards the end of a week, meet with your internal team 
+Towards the end of a week, meet with your internal team to figure out which milestones have been reached. This should get you a one-liner status update of your project too. 
+
+Based on work done during the week, you might realize that certain milestons need to be added or changed. And that's totally alright ! Plans are supposed to evolve. 
+
+You can also plan out which milestones you target to reach in the following week. This gives your team a tactile direction to follow 
+
+### 3. Broadcast updates weekly 
+
+At the end of a week, once you have reaced internal consensus with your team on the status of your project, it's now time to update your stakeholders. Follow these steps :
+
+1. Create a slack channel (if one doesn't exist already) that's purpose-built for this project. Include all stakeholders
+2. Come up with a fixed style/pattern for your updates so that over the course of the project, your updates become easier to follow and even predictable. This is a key strategy to get your stakeholders to trust you. I use the following pattern 
+```
+Hi team! @here 👋 Updates for this week :
+
+Objective : <This remains mostly constant for the duration of the project>
+Status : < You get this from your weekly internal team sync >
+
+Milestones :
+* [✅] Milestone 1
+* [✅] Milestone 2
+* [🚧] Milestone 3
+* [🚧] Milestone 4
+* [ ] Milestone 5
+
+This week:
+* <you can add in some details about what happened this week geared towards more technical stakeholders>
+
+Next week:
+* <Add in which milestones you are targetting for next week>
+```
+
+In the above update, milestones 1 and 2 are completed, 3 and 4 are in progress and 5 has not yet started
+
 
 ## The steps
 
