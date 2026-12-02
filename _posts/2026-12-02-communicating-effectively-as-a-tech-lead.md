@@ -11,6 +11,8 @@ As a Tech Lead, probably one of the easier parts of the job is "coding out" your
 
 Huge shoutout to Noel D'souza for introducing me to this ideology, here's the algorithm ;)
 
+-------
+
 As a hypothetical scenario, lets say you are leading a project to upgrade one of your agents from using GPT-5 to a newer SOTA model. Your stakeholders are the Product Manager, Engineering Manager of a consumer team, and your team memebers 
 
 ### 1. Think in milestones 
@@ -44,7 +46,7 @@ You can also plan out which milestones you target to reach in the following week
 At the end of a week, once you have reaced internal consensus with your team on the status of your project, it's now time to update your stakeholders. Follow these steps :
 
 1. Create a slack channel (if one doesn't exist already) that's purpose-built for this project. Include all stakeholders
-2. Come up with a fixed style/pattern for your updates so that over the course of the project, your updates become easier to follow and even predictable. This is a key strategy to get your stakeholders to trust you. I use the following pattern 
+2. Come up with a fixed style/pattern for your updates so that over the course of the project, your updates become easier to follow and even predictable. This is a key strategy to getting your stakeholders to trust you. I use the following pattern 
 ```
 Hi team! @here 👋 Updates for this week :
 
@@ -68,10 +70,11 @@ Next week:
 In the above update, milestones 1 and 2 are completed, 3 and 4 are in progress and 5 has not yet started
 
 
-## The steps
+-----
 
-<!-- Add the steps here. -->
+I have been following this ideology for the past few months, and some observations/benefits that have stood out for me :
 
-## What success looks like
-
-<!-- Describe how these steps lead to happy and satisfied stakeholders. -->
+* I spend less time fleshing out intricate details about the project on Day 1 and instead start visualizing what a stakeholder expects from me at the end of the project
+* Once you visualize the end state/milestone of a project, it's easy to apply divide-and-conquer and break up the project into high-level chunks and then plan end states/milestones for each of those chunks. 
+* Be careful that you dont spend too much time thinking about breaking up your project to find milestones on Day 1. Accept that your plan will evolve as you reach your milestones
+* At the end of a project, going to your project's slack channel and seeing how you gradually "green-ticked" your milestones over weeks is super satisfying ! :) 
